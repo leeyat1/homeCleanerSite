@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Request a Quote | HomeCleaners</title>
+<meta name="description" content="Request a free, no-obligation cleaning quote from HomeCleaners. Tell us about your space and we'll get back to you quickly.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="index.html" class="logo">Home<span>Cleaners</span></a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="tel:+15551234567" class="nav-phone">📞 (555) 123-4567</a>
+      <a href="quote.html" class="nav-cta">Request a Quote</a>
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <div class="page-header">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> / Request a Quote</div>
+      <h1>Request a Free Quote</h1>
+      <p>Tell us about the job and we'll send a no-obligation quote, usually within one business day.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="container" style="max-width: 780px;">
+      <div class="form-card">
+
+        <div class="form-success">Thanks! Your request has been received. Our team will contact you within one business day with your free quote.</div>
+
+        <form data-demo-form>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="q-name">Full Name <span class="required">*</span></label>
+              <input type="text" id="q-name" name="name" required>
+            </div>
+            <div class="form-group">
+              <label for="q-phone">Phone Number <span class="required">*</span></label>
+              <input type="tel" id="q-phone" name="phone" placeholder="(555) 123-4567" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="q-email">Email <span class="required">*</span></label>
+              <input type="email" id="q-email" name="email" required>
+            </div>
+            <div class="form-group">
+              <label for="q-preferred-contact">Preferred Contact Method</label>
+              <select id="q-preferred-contact" name="preferred_contact">
+                <option value="phone">Phone Call</option>
+                <option value="text">Text Message</option>
+                <option value="email">Email</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="q-address">Service Location / Address <span class="required">*</span></label>
+            <input type="text" id="q-address" name="address" placeholder="Street address, city, and ZIP" required>
+            <p class="form-note">See our full <a href="contact.html#map">service area</a> — Downtown, Northside, Eastvale, Westbrook, Lakeview, Riverside, Maple Heights, Sunset Hills, and nearby.</p>
+          </div>
+
+          <fieldset>
+            <legend>Type of Job <span class="required">*</span></legend>
+            <div class="radio-group">
+              <label class="radio-option"><input type="radio" name="job_type" value="standard" required> Standard Cleaning</label>
+              <label class="radio-option"><input type="radio" name="job_type" value="deep"> Deep Cleaning</label>
+              <label class="radio-option"><input type="radio" name="job_type" value="move"> Move In / Move Out</label>
+              <label class="radio-option"><input type="radio" name="job_type" value="office"> Office / Commercial</label>
+              <label class="radio-option"><input type="radio" name="job_type" value="recurring"> Recurring Plan</label>
+              <label class="radio-option"><input type="radio" name="job_type" value="other"> Other / Not Sure</label>
+            </div>
+          </fieldset>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="q-property">Property Type</label>
+              <select id="q-property" name="property_type">
+                <option value="apartment">Apartment / Condo</option>
+                <option value="house">House</option>
+                <option value="office">Office / Commercial Space</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="q-size">Approx. Size (sq ft or # of bedrooms)</label>
+              <input type="text" id="q-size" name="size" placeholder="e.g. 2 bed / 2 bath, ~1,200 sq ft">
+            </div>
+          </div>
+
+          <fieldset>
+            <legend>Urgency <span class="required">*</span></legend>
+            <div class="radio-group">
+              <label class="radio-option"><input type="radio" name="urgency" value="asap" required> ASAP / Same Week</label>
+              <label class="radio-option"><input type="radio" name="urgency" value="week"> Within 1–2 Weeks</label>
+              <label class="radio-option"><input type="radio" name="urgency" value="flexible"> Flexible / Just Planning</label>
+            </div>
+          </fieldset>
+
+          <div class="form-group">
+            <label for="q-date">Preferred Date</label>
+            <input type="date" id="q-date" name="preferred_date">
+          </div>
+
+          <div class="form-group">
+            <label for="q-details">Additional Details</label>
+            <textarea id="q-details" name="details" placeholder="Tell us about pets, parking, access instructions, or specific areas of focus."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Submit Quote Request</button>
+          <p class="form-note text-center mt-32">By submitting, you agree to be contacted about your request. We never share your information.</p>
+
+        </form>
+      </div>
+
+      <div class="text-center mt-32">
+        <p>Prefer to talk it through? <a class="phone-link" href="tel:+15551234567">Call us at (555) 123-4567</a></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo">Home<span>Cleaners</span></div>
+        <p>Reliable, thorough, and friendly home &amp; office cleaning across the metro area.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">Standard Cleaning</a></li>
+          <li><a href="services.html">Deep Cleaning</a></li>
+          <li><a href="services.html">Move In / Out</a></li>
+          <li><a href="services.html">Office Cleaning</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>123 Main Street, Suite 100<br>Your City, ST 12345</p>
+        <p><a href="tel:+15551234567">(555) 123-4567</a><br><a href="mailto:hello@homecleaners.example">hello@homecleaners.example</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 HomeCleaners. All rights reserved.</span>
+      <span>Licensed, bonded &amp; insured</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
