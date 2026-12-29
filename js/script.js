@@ -1,4 +1,4 @@
-// HomeCleaners — shared site script
+// HardWork — shared site script
 
 document.addEventListener('DOMContentLoaded', function () {
 

@@ -1,4 +1,4 @@
-Photo folder for HomeCleaners website
+Photo folder for HardWork website
 ======================================
 
 Every dashed "photo-placeholder" box in the site is where a real photo
